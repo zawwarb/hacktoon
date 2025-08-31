@@ -1,0 +1,131 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+.nav-inner {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.navbar a:hover {
+  color: #b30000;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.nav-right .btn {
+  border: 2px solid #b30000;
+  color: #b30000;
+  padding: 8px 15px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+.nav-right .btn:hover {
+  background: #b30000;
+  color: #fff;
+}
+.nav-right .phone {
+  font-size: 14px;
+  color: #b30000;
+}
+
+/* Push content down (so navbar doesn’t overlap) */
+main {
+  padding-top: 90px;
+}
+
+/* Hero Section */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.hero-img {
+  position: relative;
+  flex: 1;
+}
+.hero-img img {
+  width: 100%;
+  border-radius: 20px 20px 0 20px; /* special rounded corner */
+}
+.experience-box {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: #b30000;
+  color: #fff;
+  padding: 15px 20px;
+  text-align: center;
+}
+.experience-box h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+.hero-text {
+  flex: 1;
+}
+.hero-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #4a1a1a;
+}
+.hero-text .quote {
+  font-style: italic;
+  margin-bottom: 15px;
+  color: #333;
+}
+.hero-text .desc {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+.hero-text .author {
+  font-weight: 600;
+}
+.hero-text .author span {
+  color: #b30000;
+}
+.signature {
+  margin-top: 10px;
+  width: 120px;
+}
